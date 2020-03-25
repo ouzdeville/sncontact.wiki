@@ -10,4 +10,4 @@ Dans un service coté serveur va agréger toutes les positions et trouver les pe
 **Utiliser les données Bluetooth et/ou NFC **
 
 Le deuxième scénario stipule que le device client à déja trouver autour de lui des contact par Bluetooth et/ou NFC et envoie donc 
-les informations de ce contact au serveur (celui-ci).
+les informations de ce contact au serveur (celui-ci) via le service **/contacts/addcontact**.
